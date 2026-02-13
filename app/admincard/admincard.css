@@ -1,0 +1,116 @@
+.stdet {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(260px, 2fr));
+gap: 10px;
+  width: 830px;
+  height: 40px;
+}
+
+/* Card */
+.student-card {
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background: #fff;
+  padding: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+}
+
+/* Header */
+.card-header {
+  display: flex;
+  justify-content: start;
+  gap: 60px;margin-left: 16px;
+  align-items: center;
+}
+
+.schoolname {
+  font-weight: bold;
+  font-size: 17px;
+}
+
+.address {
+  font-size: 13px;
+  font-weight: 600;
+  padding-left: 25px;
+  color: rgb(24, 23, 23);
+}
+.detail{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.detimg{
+    margin-right: 12px;
+    margin-top: 19px;
+    box-shadow: 1px 1px 1px 2px  rgb(133, 127, 127);
+}
+/* Body */
+.card-body {
+    
+  margin-top: 10px;
+}
+
+.examt{
+    font-size: 12px;
+    font-weight: 800;
+    margin-left: 12px;
+    text-align: center;
+}
+.ad{
+    background-color: rgb(181, 211, 50);
+}
+
+.card-body p {
+  margin: 4px 0;
+}
+.footer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-left: 10px;
+    margin-right: 30px;
+    
+    padding-top:20px ;
+   
+    gap: 60;
+}
+.print{
+display: block;
+border-radius: 20%;
+padding-left: 15px;
+padding-bottom: 6px;
+padding-right: 15px;
+padding-top: 6px;
+background-color: rgb(61, 206, 250);
+margin-left: 1000px;
+
+}
+.print:hover{
+    background-color: blue;
+    cursor: pointer;
+}/* Hide everything else on print except .print-card */
+@media print {
+    .navbar-layout {
+    visibility: hidden; /* Hide everything */
+  }
+  .navbar-content{
+    visibility:visible;
+    padding-left: 1px;
+    padding-right: 1px;
+    margin-left:  1px;
+    margin-right: 3px;
+  }
+
+   
+
+  .print-card {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+  }
+
+  .print {
+    display: none; /* Hide the print button */
+  }
+}

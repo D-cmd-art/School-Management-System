@@ -1,0 +1,61 @@
+.navbar-layout{
+    display: flex;
+    gap: 20px;
+}
+.navbar{
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 230px;
+
+    background-color: black;
+    min-height: 100vh;
+    padding: 20px;
+   
+    
+}
+.ntext{
+    display: flex;
+    flex-direction: column;
+    margin-top: 30px;
+    gap: 30;
+    list-style: none;
+    padding: 0;
+    
+}
+.ntext li{
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+.ntext li a{
+  display: block;
+  padding: 12px;
+   color: white;
+  text-decoration: none;
+
+}
+ 
+.ntext li a:hover{
+   
+    background: blue;
+    padding: 10px;
+    border-radius: 50;
+    width: 190;
+    max-height: 400;
+}
+.ntext li a.active {
+    background: blue;
+    border-radius: 6px;
+    width: 190px;
+}
+
+
+.navbar-content{
+    margin-left:230px ;
+    padding: 20px;
+    width: calc(100% -230px);
+    min-height: 100vh;
+    overflow-y: auto;
+}
